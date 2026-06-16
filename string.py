@@ -1,0 +1,13 @@
+fruits=["orange","apple","banana","mango"]
+print(fruits)
+fruits.append("orange")
+print(fruits)
+print(fruits[2])
+fruits.append("apple")
+print(fruits)
+fruits.append("orange")
+print(fruits)
+fruits.remove("mango")
+print(fruits)
+count_banana=fruits.count("banana")
+print(count_banana)
